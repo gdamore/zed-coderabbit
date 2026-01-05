@@ -1,0 +1,24 @@
+id = "coderabbit"
+name = "CodeRabbit"
+version = "0.1.0"
+schema_version = 1
+authors = ["CodeRabbit Community <support@coderabbit.ai>"]
+description = "AI-powered code reviews directly in Zed using CodeRabbit CLI"
+repository = "https://github.com/coderabbit-ai/zed-coderabbit"
+homepage = "https://coderabbit.ai"
+
+[slash_commands.coderabbit-review]
+description = "Review uncommitted changes with CodeRabbit AI"
+requires_argument = false
+
+[slash_commands.coderabbit-review-all]
+description = "Review all changes in the current branch with CodeRabbit AI"
+requires_argument = false
+
+[slash_commands.coderabbit-auth]
+description = "Authenticate with CodeRabbit CLI"
+requires_argument = false
+
+[slash_commands.coderabbit-config]
+description = "Configure CodeRabbit extension settings"
+requires_argument = true

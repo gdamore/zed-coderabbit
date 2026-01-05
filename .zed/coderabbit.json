@@ -1,0 +1,21 @@
+{
+  "cli_path": "coderabbit",
+  "auto_apply_fixes": false,
+  "review_mode": "plain",
+  "base_branch": "main",
+  "exclude_patterns": [
+    "node_modules/**",
+    "target/**",
+    "build/**",
+    "dist/**",
+    ".git/**",
+    "*.log",
+    "coverage/**",
+    ".next/**",
+    ".nuxt/**",
+    "vendor/**",
+    "Pods/**",
+    ".gradle/**",
+    ".cargo/**"
+  ]
+}
